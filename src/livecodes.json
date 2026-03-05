@@ -1,0 +1,32 @@
+{
+  "title": "Untitled Project",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "script",
+  "markup": {
+    "language": "html",
+    "content": "<div class=\"container\">\n  <h1>Hello, I am Ava, your personal learning Assistant</h1>\n  <h2>What shall I call you? <input type=\"text\" id=\"name\" /></h2>\n  <div id=\"welcome\" class=\"hide\">\n    <h1>Hello, <span id=\"student-name\"></span>!</h1>\n    <button id=\"counter-button\">Click here to Start Learning</button>\n    <p>You clicked Start Learning \"<span id=\"counter\">0</span>\" times.</p>\n  </div>\n</div>\n"
+  },
+  "style": {
+    "language": "css",
+    "content": ".container,\n.container button {\n  text-align: center;\n  font: 1em sans-serif;\n}\n.logo {\n  width: 150px;\n}\n.show {\n  display: block !important;\n}\n.hide {\n  display: none;\n}"
+  },
+  "script": {
+    "language": "javascript",
+    "content": "const title = document.querySelector(\"#title\");\nconst counter = document.querySelector(\"#counter\");\nconst button = document.querySelector(\"#counter-button\");\nconst nameInput = document.querySelector(\"#name\");\nconst welcome = document.querySelector(\"#welcome\");\nconst studentName = document.querySelector(\"#student-name\");\n\n// title.innerText = \"JavaScript\";\nlet count = 0;\n\nbutton.addEventListener(\"click\", () => {\n  count++;\n  counter.innerText = count;\n});\n\nnameInput.addEventListener(\"input\", () => {\n  welcome.classList.add(\"show\");\n\n  studentName.innerHTML = nameInput.value;\n});\n"
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "48"
+}
